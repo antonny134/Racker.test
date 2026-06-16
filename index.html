@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Racker</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background: rgb(93, 39, 145);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh; /* Ajustado de 999px para 100vh para se adaptar à tela */
+        }
+        .tema input{
+            display: flex;
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 10px; /* Adicionado para espaçamento */
+        }
+        .tema{
+            background: #ccc;
+            padding: 50px;
+            border-radius: 15px;
+        }
+        .tema button{
+            cursor: pointer;
+            margin-top: 5px;
+            margin-left: 49px;
+            font-size: 19px;
+            border-radius: 5px;
+            padding: 5px 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-family: sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <nav class="tema">
+       <div class="tst">
+         <form action="passou.html" method="post" id="form">
+             <!-- Adicionados IDs para o JavaScript conseguir ler os valores -->
+             <label for="email">E-mail</label>
+             <input type="email" id="email" placeholder="test@gmail.com" required>
+             
+             <label for="senha">Senha</label>
+             <input type="password" id="senha" placeholder="1234" required>
+             
+             <!-- Removido o onclick daqui, o controle agora é feito no submit do form -->
+             <button type="submit">Enviar</button>
+        </form>
+       </div>
+    </nav>
+    <script src="js.js"></script>
+</body>
+</html>
